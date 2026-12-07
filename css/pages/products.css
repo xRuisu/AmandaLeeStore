@@ -1,19 +1,10 @@
-:root {
-    --pink: #f5cfd8;
-    --light-pink: #f9dfe3;
-    --blush: #efbccb;
-    --lavender: #d8c7e6;
-    --light-lavender: #eadff1;
-    --cream: #f8e5d1;
-    --mauve: #a65475;
-    --deep-mauve: #754458;
-    --text: #654f59;
-}
 
+/* Ignored */
 * {
     box-sizing: border-box;
 }
 
+/* Ignored */
 body {
     margin: 0;
     padding-bottom: 45px;
@@ -28,6 +19,7 @@ body {
     );
 }
 
+/* Ignored */
 a {
     color: inherit;
     text-decoration: none;
@@ -41,6 +33,7 @@ button {
     cursor: pointer;
 }
 
+/* Ignored, excludes line-spacing */
 .top-bar {
     text-align: center;
     padding: 11px 15px;
