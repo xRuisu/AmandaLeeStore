@@ -3,13 +3,6 @@
             position: relative;
             overflow: hidden;
             padding: 85px 20px 75px;
-            background:
-                radial-gradient(circle at 78% 38%,
-                    rgba(211,190,231,.75), transparent 30%),
-                radial-gradient(circle at 20% 30%,
-                    rgba(244,188,203,.6), transparent 32%),
-                linear-gradient(120deg,
-                    #f5d2db, #f6dfda, #dfd1eb);
         }
 
         .hero-container {
@@ -104,8 +97,6 @@
         }
 
         .soap-cream {
-            background: linear-gradient(145deg,
-                #fff1d7, #e8c79f);
             color: #90694f;
             top: 55px;
             left: 20px;
@@ -113,8 +104,6 @@
         }
 
         .soap-lavender {
-            background: linear-gradient(145deg,
-                #e9d8f2, #c4a9d9);
             color: #785a8c;
             top: 165px;
             right: 10px;
@@ -122,8 +111,6 @@
         }
 
         .soap-pink {
-            background: linear-gradient(145deg,
-                #f9d5df, #eaaec1);
             color: #9e5874;
             bottom: 38px;
             left: 65px;
@@ -144,8 +131,6 @@
         ========================================= */
         .story {
             padding: 95px 20px;
-            background: linear-gradient(135deg,
-                #f6dcdf, #eadbed, #f5ddd2);
         }
 
         .section-container {
@@ -182,8 +167,6 @@
             margin: auto;
             padding: 55px 60px;
             border-radius: 30px;
-            background: linear-gradient(145deg,
-                #f2cfd8, #e5d5ec, #f2d8ce);
             border: 1px solid rgba(158,80,113,.16);
             box-shadow: 0 18px 40px rgba(105,68,87,.12);
         }
@@ -207,8 +190,6 @@
         ========================================= */
         .features-section {
             padding: 90px 20px;
-            background: linear-gradient(135deg,
-                #f4d4dc, #eaddea, #dfd2eb, #f4d9ce);
         }
 
         .features-grid {
@@ -260,40 +241,6 @@
         }
 
         /* =========================================
-           FINAL BANNER
-        ========================================= */
-        .final-banner {
-            padding: 70px 20px;
-            text-align: center;
-            background:
-                radial-gradient(circle at 20% 50%,
-                    rgba(248,190,208,.75), transparent 28%),
-                radial-gradient(circle at 80% 40%,
-                    rgba(205,185,227,.75), transparent 30%),
-                linear-gradient(100deg,
-                    #edc5d2, #ddcde8, #efd0c7);
-        }
-
-        .final-banner h2 {
-            font-family: Georgia, serif;
-            font-size: clamp(2rem, 4vw, 3.3rem);
-            font-weight: normal;
-            color: var(--deep-mauve);
-        }
-
-        .final-banner h2 em {
-            color: var(--mauve);
-        }
-
-        .final-banner p {
-            font-family: Georgia, serif;
-            font-style: italic;
-            font-size: 1.2rem;
-            color: #765061;
-            margin-top: 15px;
-        }
-
-        /* =========================================
            RESPONSIVE DESIGN
         ========================================= */
         @media (max-width: 900px) {
@@ -318,14 +265,6 @@
         }
 
         @media (max-width: 650px) {
-            .nav-container {
-                flex-direction: column;
-            }
-
-            nav {
-                justify-content: center;
-                gap: 14px;
-            }
 
             .about-hero {
                 padding: 70px 20px 40px;

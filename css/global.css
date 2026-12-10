@@ -69,7 +69,7 @@ a {
         }
 
 header {
-            background: rgba(248, 224, 225, 0.95);
+            /* background: rgba(248, 224, 225, 0.95); */
 
             border-bottom:
                 1px solid rgba(157, 79, 112, 0.16);
@@ -77,6 +77,13 @@ header {
             box-shadow:
                 0 7px 25px rgba(110, 70, 90, 0.08);
 }
+
+.title-hero {
+            position: relative;
+            overflow: hidden;
+            padding: 85px 20px 75px;
+            text-align: center;
+        }
 
 .nav-container {
             max-width: 1150px;
@@ -119,7 +126,7 @@ header {
             bottom: 0;
             width: 0;
             height: 2px;
-            background: var(--mauve);
+            /* background: var(--mauve); */
             transition: width 0.3s ease;
         }
 
@@ -129,7 +136,7 @@ header {
         }
 
         footer {
-            background: #dbc8d2;
+            /* background: #dbc8d2; */
             color: #664d59;
             text-align: center;
             padding: 30px 20px;
@@ -140,7 +147,7 @@ header {
             position: absolute;
             border-radius: 50%;
 
-            background:
+            /* background:
                 radial-gradient(
                     circle at 28% 23%,
                     rgba(255,255,255,0.95) 0%,
@@ -149,7 +156,7 @@ header {
                     rgba(225,190,230,0.16) 55%,
                     rgba(184,155,211,0.15) 75%,
                     transparent 100%
-                );
+                ); */
 
             border:
                 1px solid rgba(255,255,255,0.85);
@@ -183,7 +190,7 @@ header {
             left: 20%;
             top: 17%;
             border-radius: 50%;
-            background: rgba(255,255,255,0.85);
+            /* background: rgba(255,255,255,0.85); */
             transform: rotate(-30deg);
             filter: blur(1px);
         }
@@ -243,6 +250,35 @@ header {
             animation-delay: 0.7s;
         }
 
+    .final-banner {
+    text-align: center;
+    padding: 60px 20px;
+    background:
+        radial-gradient(circle at 20% 50%, rgba(248,190,208,.75), transparent 28%),
+        radial-gradient(circle at 80% 40%, rgba(205,185,227,.75), transparent 30%),
+        linear-gradient(100deg, #edc5d2, #ddcde8, #efd0c7);
+        } 
+        
+
+        .final-banner h2 {
+            color: var(--deep-mauve);
+            font-family: Georgia, serif;
+            font-size: clamp(2rem, 4vw, 3.3rem);
+            font-weight: normal;
+        }
+
+        .final-banner em {
+            color: var(--mauve);
+        }
+
+        .final-banner p {
+            margin-top: 12px;
+            color: #765061;
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 1.2rem;
+        }
+
         @keyframes bubbleFloat {
             0%, 100% {
                 transform: translateY(0) translateX(0);
@@ -252,6 +288,17 @@ header {
                 transform: translateY(-14px) translateX(4px);
             }
         }
+
+    @media (max-width: 650px) {
+        .nav-container {
+        flex-direction: column;
+         }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+}
         
         @media (prefers-reduced-motion: reduce) {
             *,

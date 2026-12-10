@@ -12,44 +12,6 @@ button {
     display: none !important;
 }
 
-.brand {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 1.45rem;
-    font-style: italic;
-    color: var(--mauve);
-    font-weight: bold;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    gap: 26px;
-    flex-wrap: wrap;
-}
-
-nav a {
-    color: #8b5067;
-    font-size: .9rem;
-    font-weight: bold;
-    padding-bottom: 6px;
-    position: relative;
-}
-
-nav a::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 0;
-    height: 2px;
-    background: var(--mauve);
-    transition: width .3s ease;
-}
-
-nav a:hover::after,
-nav a.active::after {
-    width: 100%;
-}
 
 /* =====================================
    CART HERO
@@ -59,7 +21,7 @@ nav a.active::after {
     overflow: hidden;
     padding: 85px 20px 75px;
     text-align: center;
-    background:
+    /* background:
         radial-gradient(
             circle at 75% 40%,
             rgba(211,190,231,.75),
@@ -75,7 +37,7 @@ nav a.active::after {
             #f5d2db,
             #f6dfda,
             #dfd1eb
-        );
+        ); */
 }
 
 .hero-content {
@@ -118,7 +80,7 @@ nav a.active::after {
 ===================================== */
 .cart-section {
     padding: 85px 20px;
-    background:
+    /* background:
         radial-gradient(
             circle at 15% 40%,
             rgba(239,188,205,.45),
@@ -129,7 +91,7 @@ nav a.active::after {
             #f6dcdf,
             #eadbed,
             #f5ddd2
-        );
+        ); */
 }
 
 .cart-container {
@@ -371,14 +333,14 @@ nav a.active::after {
 ===================================== */
 .shipping-section {
     padding: 85px 20px;
-    background:
+    /* background:
         linear-gradient(
             135deg,
             #f4d4dc,
             #eaddea,
             #dfd2eb,
             #f4d9ce
-        );
+        ); */
 }
 
 .shipping-container {
@@ -463,50 +425,6 @@ nav a.active::after {
 }
 
 /* =====================================
-   FINAL BANNER
-===================================== */
-.final-banner {
-    text-align: center;
-    padding: 60px 20px;
-    background:
-        radial-gradient(
-            circle at 20% 50%,
-            rgba(248,190,208,.75),
-            transparent 28%
-        ),
-        radial-gradient(
-            circle at 80% 40%,
-            rgba(205,185,227,.75),
-            transparent 30%
-        ),
-        linear-gradient(
-            100deg,
-            #edc5d2,
-            #ddcde8,
-            #efd0c7
-        );
-}
-
-.final-banner h2 {
-    color: var(--deep-mauve);
-    font-family: Georgia, serif;
-    font-size: clamp(2rem, 4vw, 3.3rem);
-    font-weight: normal;
-}
-
-.final-banner em {
-    color: var(--mauve);
-}
-
-.final-banner p {
-    margin-top: 12px;
-    color: #765061;
-    font-family: Georgia, serif;
-    font-style: italic;
-    font-size: 1.2rem;
-}
-
-/* =====================================
    MOBILE
 ===================================== */
 @media (max-width: 900px) {
@@ -516,15 +434,6 @@ nav a.active::after {
 }
 
 @media (max-width: 650px) {
-    .nav-container {
-        flex-direction: column;
-    }
-
-    nav {
-        justify-content: center;
-        gap: 14px;
-    }
-
     .panel,
     .shipping-card {
         padding: 25px;

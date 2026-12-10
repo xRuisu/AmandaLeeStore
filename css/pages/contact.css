@@ -21,10 +21,6 @@ button {
     overflow: hidden;
     padding: 85px 20px 75px;
     text-align: center;
-    background:
-        radial-gradient(circle at 75% 40%, rgba(211,190,231,.75), transparent 28%),
-        radial-gradient(circle at 20% 30%, rgba(244,188,203,.60), transparent 32%),
-        linear-gradient(120deg, #f5d2db, #f6dfda, #dfd1eb);
 }
 
 .hero-container {
@@ -67,9 +63,6 @@ button {
 ===================================== */
 .contact-section {
     padding: 85px 20px;
-    background:
-        radial-gradient(circle at 15% 40%, rgba(239,188,205,.45), transparent 28%),
-        linear-gradient(135deg, #f6dcdf, #eadbed, #f5ddd2);
 }
 
 .contact-container {
@@ -248,7 +241,6 @@ button {
 ===================================== */
 .questions-section {
     padding: 85px 20px;
-    background: linear-gradient(135deg, #f4d4dc, #eaddea, #dfd2eb, #f4d9ce);
 }
 
 .questions-card {
@@ -320,15 +312,6 @@ button {
 }
 
 @media (max-width: 650px) {
-    .nav-container {
-        flex-direction: column;
-    }
-
-    nav {
-        justify-content: center;
-        gap: 14px;
-    }
-
     .contact-card {
         padding: 26px 22px;
     }
