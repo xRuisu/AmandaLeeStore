@@ -178,99 +178,6 @@ document.querySelectorAll("[data-add]").forEach(button => {
 
 });
 
-// SAMPLE PACK CHECKBOXES
-const sampleCheckboxes = Array.from(
-    document.querySelectorAll(".sample-checkbox")
-);
-
-const sampleCount = document.getElementById(
-    "sample-count"
-);
-
-const sampleProgress = document.getElementById(
-    "sample-progress"
-);
-
-const sampleInquiry = document.getElementById(
-    "sample-inquiry"
-);
-
-const sampleMessage = document.getElementById(
-    "sample-message"
-);
-
-// GET SELECTED SAMPLES
-function selectedSamples() {
-    return sampleCheckboxes
-        .filter(checkbox => checkbox.checked)
-        .map(checkbox => checkbox.value);
-}
-
-// UPDATE SAMPLE SELECTION
-function updateSamples() {
-    const selected = selectedSamples();
-
-    // ALLOW UP TO FOUR DIFFERENT SCENTS
-    sampleCheckboxes.forEach(checkbox => {
-        checkbox.disabled =
-            !checkbox.checked && selected.length >= 4;
-    });
-
-    // UPDATE COUNTER
-    sampleCount.textContent =
-        selected.length + " of 4 samples selected";
-
-    // UPDATE PROGRESS BAR
-    sampleProgress.style.width =
-        (selected.length / 4 * 100) + "%";
-
-    // ENABLE INQUIRY BUTTON
-    sampleInquiry.disabled =
-        selected.length === 0;
-
-    // DISPLAY STATUS
-    sampleMessage.textContent =
-        selected.length === 4
-            ? "♡ You've selected four different samples!"
-            : "";
-}
-
-// LISTEN FOR CHECKBOX CHANGES
-sampleCheckboxes.forEach(checkbox => {
-    checkbox.addEventListener(
-        "change",
-        updateSamples
-    );
-});
-
-// SEND SAMPLE PACK INQUIRY
-sampleInquiry.addEventListener("click", () => {
-
-    const selected = selectedSamples();
-
-    if (!selected.length) {
-        return;
-    }
-
-    const subject = "Sample Pack Inquiry";
-
-    const body =
-        "Hello Amanda Lee Soaps & Bubbles!\n\n" +
-        "I would like to inquire about a sample pack " +
-        "with these scents:\n\n" +
-        selected.map(
-            scent => "- " + scent
-        ).join("\n") +
-        "\n\nPlease let me know the pricing " +
-        "and availability.\n\nThank you!";
-
-    window.location.href =
-        "mailto:amandaleesoaps@gmail.com" +
-        "?subject=" + encodeURIComponent(subject) +
-        "&body=" + encodeURIComponent(body);
-
-});
-
 // KEEP CART COUNTER UPDATED
 window.addEventListener(
     "storage",
@@ -279,4 +186,3 @@ window.addEventListener(
 
 // INITIALIZE PAGE
 updateCartCount();
-updateSamples();
